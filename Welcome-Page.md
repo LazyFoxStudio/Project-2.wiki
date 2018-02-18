@@ -2,7 +2,7 @@
 
 [Max Garcia:](https://github.com/MaxitoSama) Team Lead
 <img src="https://github.com/LazyFoxStudio/Project-2/blob/master/Game/Assets/Wiki/Fotos/Max.jpg" width="90">
-<img src="https://github.com/LazyFoxStudio/Project-2/blob/master/Game/Assets/Wiki/Fotos/Josep.jpg" width="90" height="120">
+<img src="https://github.com/LazyFoxStudio/Project-2/blob/master/Game/Assets/Wiki/Fotos/Josep.jpg" width="90" height="387">
 [Josep Pi:](https://github.com/joseppi) Management
 
 [Ivan Drofiak:](https://github.com/FurryGhoul) Art
