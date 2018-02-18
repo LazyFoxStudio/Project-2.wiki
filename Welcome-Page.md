@@ -3,9 +3,9 @@
 <img src="https://github.com/LazyFoxStudio/Project-2/blob/master/Game/Assets/Wiki/Fotos/warcraft%20screenshot.jpg" width="400">
 </p>
 
-The Hero of Azeroth is a Real Time Strategy game for PC based on the famous world of Warcraft. You will have to take the control of a small village and expand its resources while the orcs from the Horde tries to destroy it. 
+The Hero of Azeroth is a Real Time Strategy game for PC based on the famous world of Warcraft. You will have to take the control of a small village and expand its resources while defending it from the orcs of the Horde that tries to destroy it.
 
-Bla bla bla bla bla bla bla bla bla bla bla Bla bla bla bla bla bla bla bla bla bla bla Bla bla bla bla bla bla bla bla bla bla bla Bla bla bla bla bla bla bla bla bla bla bla Bla bla bla bla bla bla bla bla bla bla bla Bla bla bla bla bla bla bla bla bla bla bla Bla bla bla bla bla bla bla bla bla bla bla Bla bla bla bla bla bla bla bla bla bla bla Bla bla bla bla bla bla bla bla bla bla bla Bla bla bla bla bla bla bla bla bla bla bla Bla bla bla bla bla bla bla bla bla bla bla Bla bla bla bla bla bla bla bla bla bla bla Bla bla bla bla bla bla bla bla bla bla bla
+Evolve your village and turn it to a big fortress, manage your tropes and kill the orcs with your hero! It's time to recuperate the peace in Azeroth.
 
 ## Team Members of Lazy Fox
 
