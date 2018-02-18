@@ -1,4 +1,5 @@
-## GURREN LAGANN TENGEN TOPPA
+# The Hero of Azeroth
+<img src="https://github.com/LazyFoxStudio/Project-2/blob/master/Game/Assets/Wiki/Fotos/warcraft%20screenshot.jpg" width="400">
 
 ## Team Members of Lazy Fox
 
