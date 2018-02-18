@@ -1,17 +1,17 @@
 ## Team Members
 
-[Max Garcia: Team Lead](https://github.com/MaxitoSama)
+[Max Garcia:](https://github.com/MaxitoSama) Team Lead
 
-[Josep Pi: Management](https://github.com/joseppi)
+[Josep Pi:](https://github.com/joseppi) Management
 
-[Ivan Drofiak: Art](https://github.com/FurryGhoul)
+[Ivan Drofiak:](https://github.com/FurryGhoul) Art
 
-[Jaume Surís: Audio](https://github.com/Farmak09)
+[Jaume Surís:](https://github.com/Farmak09) Audio
 
-[Rodrigo de Pedro: Code](https://github.com/rodrigodpl)
+[Rodrigo de Pedro:](https://github.com/rodrigodpl) Code
 
-[Lorien Portella: Design](https://github.com/Witiza)
+[Lorien Portella:](https://github.com/Witiza) Design
 
-[Hugo Bo: QA](https://github.com/Hugo-Bo-Diaz)
+[Hugo Bo:](https://github.com/Hugo-Bo-Diaz) QA
 
-[Adrià Ferrer: UI](https://github.com/Adria-F)
+[Adrià Ferrer:](https://github.com/Adria-F) UI
