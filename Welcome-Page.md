@@ -8,7 +8,6 @@ Member | Role | Member | Role
 
 ## Index
 <p align="center">
-
 Table of Content|
 :---:|
 [Welcome page](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
