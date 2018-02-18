@@ -1,3 +1,5 @@
+## GURREN LAGANN TENGEN TOPPA
+
 ## Team Members of Lazy Fox
 
 <img src="https://github.com/LazyFoxStudio/Project-2/blob/master/Game/Assets/Wiki/Fotos/Lazy%20Fox%20Final.png">
