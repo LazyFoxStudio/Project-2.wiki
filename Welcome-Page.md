@@ -1,7 +1,7 @@
 ## Team Members
 
 <img src="https://github.com/LazyFoxStudio/Project-2/blob/master/Game/Assets/Wiki/Fotos/Max.jpg" width="90"> [Max Garcia:](https://github.com/MaxitoSama) Team Lead 
-{sp}+
+{sp} +
 <img src="https://github.com/LazyFoxStudio/Project-2/blob/master/Game/Assets/Wiki/Fotos/Lorien.jpg" width="90"> [Lorien Portella:](https://github.com/Witiza) Design
 
 <img src="https://github.com/LazyFoxStudio/Project-2/blob/master/Game/Assets/Wiki/Fotos/Josep.jpg" width="90"> [Josep Pi:](https://github.com/joseppi) Management
