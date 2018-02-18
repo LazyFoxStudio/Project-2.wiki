@@ -18,3 +18,6 @@ Member | Role | Member | Role
 [Tech Design Document](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
 [QA Plan](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
 [Production Plan](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
+
+##License
+Check our License by clicking [here](https://github.com/LazyFoxStudio/Project-2/blob/master/LICENSE.txt)
