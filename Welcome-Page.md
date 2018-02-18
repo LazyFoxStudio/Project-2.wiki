@@ -7,6 +7,14 @@ Member | Role | Member | Role
 <img src="https://github.com/LazyFoxStudio/Project-2/blob/master/Game/Assets/Wiki/Fotos/Hugo.jpg" width="90"> | [Hugo Bo:](https://github.com/Hugo-Bo-Diaz) QA | <img src="https://github.com/LazyFoxStudio/Project-2/blob/master/Game/Assets/Wiki/Fotos/Adria.jpg" width="90"> | [Adrià Ferrer:](https://github.com/Adria-F) UI
 
 ## Index
-Hello
----
-jeje
+Table of Content|
+---|
+Welcome page|
+General Analysis|
+Game Design Document|
+UI Document|
+Art Bible|
+Audio Bible|
+Tech Design Document|
+QA Plan|
+Production Plan
