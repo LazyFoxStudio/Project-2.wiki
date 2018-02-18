@@ -10,7 +10,7 @@ Member | Role | Member | Role
 |Table of Content|
 :---:|
 [Welcome page](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
-[General Analysis](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
+[General Analysis](https://github.com/LazyFoxStudio/Project-2/wiki/General-Analisis)|
 [Game Design Document](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
 [UI Document](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
 [Art Bible](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
