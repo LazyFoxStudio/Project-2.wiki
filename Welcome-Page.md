@@ -8,7 +8,7 @@ Member | Role | Member | Role
 
 ## Index
 Table of Content|
----|
+:---:|
 [Welcome page](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
 [General Analysis](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
 [Game Design Document](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
