@@ -1,7 +1,6 @@
 ## Team Members
 
-<img src="https://github.com/LazyFoxStudio/Project-2/blob/master/Game/Assets/Wiki/Fotos/Max.jpg" width="90">
-[Max Garcia:](https://github.com/MaxitoSama) Team Lead
+<img src="https://github.com/LazyFoxStudio/Project-2/blob/master/Game/Assets/Wiki/Fotos/Max.jpg" width="90"> [Max Garcia:](https://github.com/MaxitoSama) Team Lead
 
 <img src="https://github.com/LazyFoxStudio/Project-2/blob/master/Game/Assets/Wiki/Fotos/Josep.jpg" width="90">
 
