@@ -8,8 +8,7 @@ Member | Role | Member | Role
 
 ## Index
 <center>
-
-Table of Content|
+|Table of Content|
 :---:|
 [Welcome page](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
 [General Analysis](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
@@ -19,6 +18,5 @@ Table of Content|
 [Audio Bible](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
 [Tech Design Document](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
 [QA Plan](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
-[Production Plan](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)
-
+[Production Plan](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
 </center>
