@@ -2,7 +2,7 @@
 
 The Hero of Azeroth is a Real Time Strategy game for PC based on the famous world of Warcraft. You will have to take the control of a small village and expand its resources while defending it from the orcs of the Horde that tries to destroy it.
 
-Evolve your village and turn it to a big fortress, manage your tropes and kill the orcs with your hero! It's time to recuperate the peace in Azeroth.
+Upgrade your village and turn it to a big fortress, manage your tropes and kill the orcs with your hero! It's time to retake the peace in Azeroth.
 
 <p align="center"> 
 <img src="https://github.com/LazyFoxStudio/Project-2/blob/master/Game/Assets/Wiki/Fotos/warcraft%20screenshot.jpg" width="400">
