@@ -19,5 +19,5 @@ Member | Role | Member | Role
 [QA Plan](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
 [Production Plan](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
 
-##License
+## License
 Check our License by clicking [here](https://github.com/LazyFoxStudio/Project-2/blob/master/LICENSE.txt)
