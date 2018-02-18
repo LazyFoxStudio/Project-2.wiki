@@ -9,12 +9,12 @@ Member | Role | Member | Role
 ## Index
 Table of Content|
 ---|
-Welcome page|
-General Analysis|
-Game Design Document|
-UI Document|
-Art Bible|
-Audio Bible|
-Tech Design Document|
-QA Plan|
-Production Plan
+[Welcome page](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
+[General Analysis](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
+[Game Design Document](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
+[UI Document](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
+[Art Bible](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
+[Audio Bible](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
+[Tech Design Document](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
+[QA Plan](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
+[Production Plan](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)
