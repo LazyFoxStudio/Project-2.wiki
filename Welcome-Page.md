@@ -1,4 +1,7 @@
-## Team Members
+## Team Members of Lazy Fox
+
+<img src="https://github.com/LazyFoxStudio/Project-2/blob/master/Game/Assets/Wiki/Fotos/Lazy%20Fox%20Final.png">
+
 Member | Role | Member | Role
 --- | --- | --- | ---
 <img src="https://github.com/LazyFoxStudio/Project-2/blob/master/Game/Assets/Wiki/Fotos/Max.jpg" width="90" height="165"> | [Max Garcia:](https://github.com/MaxitoSama) Team Lead | <img src="https://github.com/LazyFoxStudio/Project-2/blob/master/Game/Assets/Wiki/Fotos/Lorien.jpg" width="90"> | [Lorien Portella:](https://github.com/Witiza) Design
