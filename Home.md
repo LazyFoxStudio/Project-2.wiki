@@ -42,4 +42,4 @@ Check our License by clicking [here](https://github.com/LazyFoxStudio/Project-2/
 ----
 
 
-[<img src="https://github.com/LazyFoxStudio/Project-2/blob/master/Game/Assets/Wiki/Fotos/Right%20Arrow.png" width="50">](https://github.com/LazyFoxStudio/Project-2/wiki/2-.-General-Analisis)
+[<img src="https://github.com/LazyFoxStudio/Project-2/blob/master/Game/Assets/Wiki/Fotos/Right%20Arrow.png" width="50">](https://github.com/LazyFoxStudio/Project-2/wiki/1-.-General-Analisis)
