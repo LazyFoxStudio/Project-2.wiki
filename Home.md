@@ -26,7 +26,7 @@ Member | Role | Member | Role
 ## Index
 |Table of Content|
 :---:|
-[Welcome page](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
+[Welcome page](https://github.com/LazyFoxStudio/Project-2/wiki)|
 [General Analysis](https://github.com/LazyFoxStudio/Project-2/wiki/General-Analisis)|
 [Game Design Document](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
 [UI Document](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
