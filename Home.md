@@ -27,14 +27,14 @@ Member | Role | Member | Role
 |Table of Content|
 :---:|
 [Welcome page](https://github.com/LazyFoxStudio/Project-2/wiki)|
-[General Analysis](https://github.com/LazyFoxStudio/Project-2/wiki/General-Analisis)|
-[Game Design Document](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
-[UI Document](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
-[Art Bible](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
-[Audio Bible](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
-[Tech Design Document](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
-[QA Plan](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
-[Production Plan](https://github.com/LazyFoxStudio/Project-2/wiki/Welcome-Page)|
+[General Analysis](https://github.com/LazyFoxStudio/Project-2/wiki/1-.-General-Analisis)|
+[Game Design Document](https://github.com/LazyFoxStudio/Project-2/wiki/2-.-Game-Design-Document)|
+[UI Document](https://github.com/LazyFoxStudio/Project-2/wiki/3.-UI-Document)|
+[Art Bible](https://github.com/LazyFoxStudio/Project-2/wiki/4.-Art-Bible)|
+[Audio Bible](https://github.com/LazyFoxStudio/Project-2/wiki/5.-Audio-Bible)|
+[QA Plan](https://github.com/LazyFoxStudio/Project-2/wiki/6.-QA-document)|
+[Tech Design Document](https://github.com/LazyFoxStudio/Project-2/wiki/7.-Technical-Design-Document)|
+[Production Plan](https://github.com/LazyFoxStudio/Project-2/wiki/8.-Production-Plan)|
 
 ## License
 Check our License by clicking [here](https://github.com/LazyFoxStudio/Project-2/blob/master/LICENSE.txt).
